@@ -4,8 +4,6 @@
 
 Built from real data, patterns, and punchline mechanics extracted from **20 actual standup and crowd-work transcripts** (Stavros Halkias, Sam Morril, Geoffrey Asmus, Big Jay Oakerson, Ian Bagg, Mark Normand, Akaash Singh, Taylor Tomlinson, Troy Bond, Jimmy Carr, Jeff Arcuri, Matt Rife, Andrew Schulz, Michael Blaustein, Gautham Govindan, Gabriel Iglesias, and more) — packaged in the open `SKILL.md` format for **Antigravity, Claude Code, Codex, Cursor, and OpenClaw**.
 
-*(Covers both US "AI Humor" and UK "AI Humour" searches.)*
-
 ---
 
 ## Why Standard "Be Funny" Prompts Fail
